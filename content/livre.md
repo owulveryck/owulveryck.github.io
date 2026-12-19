@@ -7,7 +7,7 @@ menu:
   main:
     name: "Book"
     weight: 40
-images: [/assets/livre/le-futur-se-trace.jpg]
+images: [/assets/livre/le-futur-se-trace-couverture.jpg]
 summary: >
   Le futur se trace (in French), by Olivier Wulveryck: maneuvering in the digital world with Wardley maps. A book for executives, CTOs and architects who want to understand the game they are playing, spot their organization's inertia and pick their strategic battles. Available on Amazon.
 outputs: ["html", "markdown"]
@@ -16,7 +16,7 @@ book:
   subtitle: "Manœuvrer dans le digital avec les cartes de Wardley"
   language: "fr"
   buy: "https://www.amazon.fr/dp/B0HJ9XLBN6"
-  image: "/assets/livre/le-futur-se-trace.jpg"
+  image: "/assets/livre/le-futur-se-trace-couverture.jpg"
   isbn: "979-8192942420"
   pages: 290
   published: "2026-09-07"
@@ -28,7 +28,7 @@ reward: false
 mathjax: false
 ---
 
-<a href="https://www.amazon.fr/dp/B0HJ9XLBN6"><img src="/assets/livre/le-futur-se-trace.jpg" alt="Cover of the book Le futur se trace, by Olivier Wulveryck" width="260" style="float: right; margin: 0 0 1em 1.5em; max-width: 45%; box-shadow: 0 4px 16px rgba(0,0,0,.15);"></a>
+<a href="https://www.amazon.fr/dp/B0HJ9XLBN6"><img src="/assets/livre/le-futur-se-trace-couverture.jpg" alt="Cover of the book Le futur se trace, by Olivier Wulveryck" width="260" style="float: right; margin: 0 0 1em 1.5em; max-width: 45%; box-shadow: 0 4px 16px rgba(0,0,0,.15);"></a>
 
 ***Le futur se trace*: maneuvering in the digital world with Wardley maps.** The book is written in French.
 

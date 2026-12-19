@@ -121,7 +121,9 @@ And it's precisely when this gesture becomes ordinary that the network can emerg
 
 ## Conclusion: from agentic products to agent-to-agent
 
-If there is one thing to remember from this post, it is that scaling the agentic SDLC requires two distinct things: a trusted distribution, and agentic products worth distributing in it. The first is a platform job. The second is a product job, and that is where the real challenges will appear.
+If there is one thing to remember from this post, it is that scaling the agentic SDLC happens in stages. The first one is under way: putting harnesses and agentic capabilities in the hands of every digital practitioner. It is essential, but it is only the first stone. Considering the agentic transformation of the SDLC complete once this stage is done means stopping too early: it would be like handing everyone an iPhone, with no App Store and no apps.
+
+Two distinct jobs remain: a trusted distribution, and agentic products worth distributing in it. The first is a platform job. The second is a product job, and that is where the real challenges will appear.
 
 Building the right agentic product, first: identifying the business gesture worth tooling, instead of piling up skills because we know how to write them. This is product management, with its discovery, its users and its adoption metrics.
 

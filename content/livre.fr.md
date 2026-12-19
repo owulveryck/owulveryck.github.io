@@ -7,7 +7,7 @@ menu:
   main:
     name: "Le livre"
     weight: 40
-images: [/assets/livre/le-futur-se-trace.jpg]
+images: [/assets/livre/le-futur-se-trace-couverture.jpg]
 summary: >
   Le futur se trace, d'Olivier Wulveryck : manœuvrer dans le digital avec les cartes de Wardley. Un livre pour les dirigeants, CTO et architectes qui veulent comprendre le jeu auquel ils jouent, repérer l'inertie de leur organisation et choisir leurs combats stratégiques. Disponible sur Amazon.
 outputs: ["html", "markdown"]
@@ -16,7 +16,7 @@ book:
   subtitle: "Manœuvrer dans le digital avec les cartes de Wardley"
   language: "fr"
   buy: "https://www.amazon.fr/dp/B0HJ9XLBN6"
-  image: "/assets/livre/le-futur-se-trace.jpg"
+  image: "/assets/livre/le-futur-se-trace-couverture.jpg"
   isbn: "979-8192942420"
   pages: 290
   published: "2026-09-07"
@@ -28,7 +28,7 @@ reward: false
 mathjax: false
 ---
 
-<a href="https://www.amazon.fr/dp/B0HJ9XLBN6"><img src="/assets/livre/le-futur-se-trace.jpg" alt="Couverture du livre Le futur se trace, d'Olivier Wulveryck" width="260" style="float: right; margin: 0 0 1em 1.5em; max-width: 45%; box-shadow: 0 4px 16px rgba(0,0,0,.15);"></a>
+<a href="https://www.amazon.fr/dp/B0HJ9XLBN6"><img src="/assets/livre/le-futur-se-trace-couverture.jpg" alt="Couverture du livre Le futur se trace, d'Olivier Wulveryck" width="260" style="float: right; margin: 0 0 1em 1.5em; max-width: 45%; box-shadow: 0 4px 16px rgba(0,0,0,.15);"></a>
 
 **Manœuvrer dans le digital avec les cartes de Wardley**
 

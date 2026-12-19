@@ -25,3 +25,21 @@
 {{- end }}
 <script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
 {{- end -}}
+{{- /* JSON-LD for the book page. */ -}}
+{{- with .Params.book -}}
+{{- $b := . -}}
+{{- $data := dict
+  "@context" "https://schema.org"
+  "@type" "Book"
+  "name" $b.title
+  "alternativeHeadline" $b.subtitle
+  "inLanguage" $b.language
+  "author" (dict "@type" "Person" "name" "Olivier Wulveryck" "url" site.Home.Permalink)
+  "image" ($b.image | absURL)
+  "url" $.Permalink
+  "description" ($.Params.summary | plainify | htmlUnescape | strings.TrimSpace)
+  "license" "https://creativecommons.org/licenses/by-sa/4.0/"
+  "offers" (dict "@type" "Offer" "url" $b.buy "availability" "https://schema.org/InStock")
+-}}
+<script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
+{{- end -}}

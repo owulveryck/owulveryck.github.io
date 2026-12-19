@@ -18,15 +18,17 @@ reward: false
 mathjax: false
 ---
 
-*In June, I described AI agents that refuse to work until they're paid, and I thought the next step was a centralized runtime where they could meet. I was wrong: not about the destination, but about the order. The iPhone story shows it: before social apps, we needed a commodity device, an app store and a shared gesture. The agentic SDLC has its kernel, the harness. What it lacks is the app store.*
+*In June, I described AI agents that refuse to work until they're paid, and I thought the next step was a centralized runtime where they could meet. I was wrong: not about the destination, but about the order. The iPhone story shows it: before social apps, we needed a commodity device, an app store and a shared gesture. The agentic SDLC has its kernel, the harness. What it lacks is two things: an app store, and agentic products worth distributing in it.*
 
 ## Executive summary
 
-This year, I wrote the pieces of an agentic operating system without seeing it: governance inside the loop, a skills registry, a mesh of agents that pay each other. This post puts them together in three ideas.
+This year, I wrote the pieces of an agentic operating system without seeing it: governance inside the loop, a skills registry, a mesh of agents that pay each other. This post puts them together in four ideas.
 
-1. **The harness[^1] is a kernel, and it's good news that it's becoming a commodity.** Like an OS kernel, it runs the agentic loops. It's mandatory, but differentiation moves up to distribution and applications.
-2. **At scale, the ADLC[^2] is about distributing gestures, not connectors.** What's at stake is an app store of controlled, secure and consistent products, each carrying a business gesture, just as the App Store and the HIG did for the iPhone. MCPs and skills are the raw material, not the answer.
-3. **The network effect will come, but last.** A mesh of agents delegating work and paying each other is the social-app layer. It only emerges once the kernel and the distribution are taken for granted.
+1. **The harness[^1] is a kernel, and it's good news that it's becoming a commodity.** Like an OS kernel, it runs the agentic loops. It's mandatory, but differentiation moves up to distribution and products.
+2. **What's missing is a trusted distribution.** Public marketplaces solve availability, not trust. At company scale, we need the equivalent of an App Store: a governed distribution that guarantees what it offers is validated for the information system.
+3. **What we must distribute are agentic products, not connectors.** MCPs and skills are the raw material. At scale, the ADLC[^2] needs products: gestures bundled around a business problem, owned by a team, and following a common grammar, just as the HIG did for the iPhone.
+4. **Agent-to-agent will grow out of the products themselves.** Tomorrow, agentic products will rely on remote capabilities owned by other teams. That is where the mesh of agents delegating work and paying each other will start: the social-app layer, which comes last.
+
 
 ## The mesh wasn't wrong, it was premature
 
@@ -54,7 +56,7 @@ The agentic SDLC follows the same order. The mesh is the last step, the one that
 
 ## The agentic SDLC has its kernel, not yet its App Store
 
-In this table, the first row is almost done and the second one is empty. That is where scaling is at stake today.
+In this table, the first row is almost done. The next two are empty: we lack a distribution, and we lack what to distribute in it. That is where scaling is at stake today.
 
 ### The harness is a kernel becoming a commodity
 
@@ -117,15 +119,24 @@ Here, guardrails play the role of the barriers on a Formula 1 track: well placed
 
 And it's precisely when this gesture becomes ordinary that the network can emerge.
 
-## The mesh comes last, and that's fine
+## Conclusion: from agentic products to agent-to-agent
 
-Once the kernel and the distribution are commodities, the second chain can join the first. Agents will delegate work from one product to another, across teams. This is also where the centralized runtime I imagined in June finds its place: agents need somewhere to meet that is not a developer's laptop.
+If there is one thing to remember from this post, it is that scaling the agentic SDLC requires two distinct things: a trusted distribution, and agentic products worth distributing in it. The first is a platform job. The second is a product job, and that is where the real challenges will appear.
 
-And the question of who pays for what will come back. Isn't that contradictory with a marketless platform? Not really. The platform has no market for its users: teams adopt a gesture because it is easier, not because they buy it. But between agents, a price is a signal. When an agent delegates a task to another, someone consumes tokens, compute and the time of the team that maintains the product. Making that cost visible, like internal chargeback but at the scale of a single task, is what lets agents choose the most efficient path. That's when A2A and AP2 will find their place.
+Building the right agentic product, first: identifying the business gesture worth tooling, instead of piling up skills because we know how to write them. This is product management, with its discovery, its users and its adoption metrics.
+
+Building it well, then: a product that integrates cleanly with the harness, whichever one it is. It respects its permissions and hooks, uses context sparingly, speaks the common grammar (framing, checkpoints, evidence, guardrails) and proves through evaluations that it does what it promises.
+
+And tomorrow, these products won't be able to embed everything. Knowledge of the enterprise architecture, security rules or a domain's data belong to other teams, who will expose them as remote capabilities. An agentic product running in a developer's harness will then call a remote agent, not just a connector. That is where agent-to-agent will start: not from a will to build a mesh, but from a product's very concrete need to rely on a capability it doesn't own. This was, in fact, the scenario of my June demo: a local agent consulting a central architecture agent.
+
+This is also where the centralized runtime I imagined in June finds its place: these remote capabilities need to run somewhere, and it isn't a developer's laptop.
+
+And the question of who pays for what will come back. Isn't that contradictory with a marketless platform? Not really. The platform has no market for its users: teams adopt a gesture because it is easier, not because they buy it. But between agents, a price is a signal. When a product delegates a task to a remote capability, someone consumes tokens, compute and the time of the team that maintains it. Making that cost visible, like internal chargeback but at the scale of a single task, is what lets agents choose the most efficient path. That's when A2A and AP2 will find their place.
 
 That will be the time for working together at scale, and for real network effects between gesture producers. As Choudary points out, the network effect no longer depends on the size of the producer and consumer bases, but on the quality of the interactions the platform makes possible[^8].
 
 Protocols will have to adapt too. AP2 was designed for e-commerce: internally, part of its payment flow, such as the checkout phase inherited from shopping carts, is not strictly necessary. In my June prototype, I implemented the full protocol anyway, to show the complete flow end to end.
+
 
 > **The mesh wasn't a mistake. It was the next layer.**
 

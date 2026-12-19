@@ -18,15 +18,17 @@ reward: false
 mathjax: false
 ---
 
-*En juin, je décrivais des agents qui refusent de travailler tant qu'ils ne sont pas payés, et je pensais que l'étape suivante était un runtime centralisé où ils pourraient se retrouver. Je me suis trompé, pas sur la destination mais sur l'ordre. L'histoire de l'iPhone le montre : avant les applications sociales, il a fallu un appareil devenu commodité, un App Store et un geste partagé. Le SDLC agentique a son noyau, le harnais. Il lui manque l'App Store.*
+*En juin, je décrivais des agents qui refusent de travailler tant qu'ils ne sont pas payés, et je pensais que l'étape suivante était un runtime centralisé où ils pourraient se retrouver. Je me suis trompé, pas sur la destination mais sur l'ordre. L'histoire de l'iPhone le montre : avant les applications sociales, il a fallu un appareil devenu commodité, un App Store et un geste partagé. Le SDLC agentique a son noyau, le harnais. Il lui manque deux choses : un App Store, et des produits agentiques qui méritent d'y être distribués.*
 
 ## En résumé
 
-Cette année, j'ai écrit les morceaux d'un système d'exploitation agentique sans le voir : la gouvernance dans la boucle, un registre de skills, un maillage d'agents qui se rémunèrent entre eux. Cet article les assemble en trois idées.
+Cette année, j'ai écrit les morceaux d'un système d'exploitation agentique sans le voir : la gouvernance dans la boucle, un registre de skills, un maillage d'agents qui se rémunèrent entre eux. Cet article les assemble en quatre idées.
 
-1. **Le harnais[^1] est un noyau, et c'est une bonne nouvelle qu'il devienne une commodité.** Comme le noyau d'un OS, il fait tourner les boucles agentiques. Il est indispensable, mais la différenciation se déplace vers la distribution et les applications.
-2. **À l'échelle, l'ADLC[^2] consiste à distribuer des gestes, pas des connecteurs.** L'enjeu est un App Store de produits maîtrisés, sécurisés et cohérents, chacun portant un geste métier, exactement comme l'App Store et les HIG l'ont fait pour l'iPhone. Les MCP et les skills sont la matière première, pas la réponse.
-3. **L'effet de réseau viendra, mais en dernier.** Un maillage d'agents qui se délèguent du travail et se rémunèrent, c'est la couche des applications sociales. Elle n'émerge qu'une fois le noyau et la distribution considérés comme acquis.
+1. **Le harnais[^1] est un noyau, et c'est une bonne nouvelle qu'il devienne une commodité.** Comme le noyau d'un OS, il fait tourner les boucles agentiques. Il est indispensable, mais la différenciation se déplace vers la distribution et les produits.
+2. **Il manque une distribution de confiance.** Les marketplaces publiques résolvent la disponibilité, pas la confiance. À l'échelle d'une entreprise, il faut l'équivalent d'un App Store : une distribution gouvernée, qui garantit que ce qu'elle propose est validé pour le système d'information.
+3. **Ce qu'il faut distribuer, ce sont des produits agentiques, pas des connecteurs.** Les MCP et les skills sont la matière première. À l'échelle, l'ADLC[^2] demande des produits : des gestes assemblés autour d'un problème métier, portés par une équipe, et qui respectent une grammaire commune, comme les HIG pour l'iPhone.
+4. **L'agent-to-agent naîtra des produits eux-mêmes.** Demain, les produits agentiques s'appuieront sur des capacités déportées, portées par d'autres équipes. C'est de là que partira le maillage d'agents qui se délèguent du travail et se rémunèrent : la couche des applications sociales, qui arrive en dernier.
+
 
 ## Le maillage n'était pas faux, il était prématuré
 
@@ -54,7 +56,7 @@ Le SDLC agentique suit le même ordre. Le maillage est la dernière étape, cell
 
 ## Le SDLC agentique a son noyau, pas encore son App Store
 
-Dans ce tableau, la première ligne est presque acquise et la deuxième est vide. C'est là que se joue aujourd'hui le passage à l'échelle.
+Dans ce tableau, la première ligne est presque acquise. Les deux suivantes sont vides : il manque une distribution, et il manque ce qu'on y distribue. C'est là que se joue aujourd'hui le passage à l'échelle.
 
 ### Le harnais est un noyau en voie de banalisation
 
@@ -117,15 +119,24 @@ Ici, les garde-fous jouent le rôle des barrières sur un circuit de Formule 1 :
 
 Et c'est précisément quand ce geste devient banal que le réseau peut émerger.
 
-## Le maillage arrive en dernier, et c'est normal
+## Conclusion : du produit agentique à l'agent-to-agent
 
-Une fois le noyau et la distribution devenus des commodités, la seconde chaîne peut rejoindre la première. Les agents délégueront du travail d'un produit à un autre, entre équipes. C'est aussi là que le runtime centralisé que j'imaginais en juin trouve sa place : les agents ont besoin d'un endroit où se retrouver qui ne soit pas le portable d'un développeur.
+Si l'on ne retient qu'une chose de cet article, c'est que le passage à l'échelle du SDLC agentique demande deux choses distinctes : une distribution de confiance, et des produits agentiques qui méritent d'y être distribués. La première est un chantier de plateforme. La seconde est un chantier de produit, et c'est là que les vrais défis vont apparaître.
 
-Et la question de qui paie quoi reviendra. N'est-ce pas contradictoire avec une plateforme sans marché ? Pas vraiment. La plateforme n'a pas de marché pour ses utilisateurs : les équipes adoptent un geste parce qu'il est plus simple, pas parce qu'elles l'achètent. Mais entre agents, un prix est un signal. Quand un agent délègue une tâche à un autre, quelqu'un consomme des tokens, du calcul et du temps de l'équipe qui maintient le produit. Rendre ce coût visible, comme une refacturation interne mais à l'échelle d'une tâche, c'est ce qui permet aux agents de choisir le chemin le plus efficient. C'est là qu'A2A et AP2 trouveront leur place.
+Faire le bon produit agentique, d'abord : identifier le geste métier qui vaut la peine d'être outillé, plutôt que d'empiler des skills parce qu'on sait les écrire. C'est du product management, avec sa découverte, ses utilisateurs et ses métriques d'adoption.
+
+Le faire bien, ensuite : un produit qui s'intègre proprement au harnais, quel qu'il soit. Il respecte ses permissions et ses hooks, consomme le contexte avec parcimonie, parle la grammaire commune (cadrage, points de contrôle, preuves, garde-fous) et prouve par des évaluations qu'il fait ce qu'il promet.
+
+Et demain, ces produits ne pourront pas tout embarquer. La connaissance de l'architecture d'entreprise, les règles de sécurité ou les données d'un domaine appartiennent à d'autres équipes, qui les exposeront comme des capacités déportées. Un produit agentique qui tourne dans le harnais d'un développeur appellera alors un agent distant, et plus seulement un connecteur. C'est de là que partira l'agent-to-agent : non pas d'une volonté de construire un maillage, mais du besoin très concret d'un produit de s'appuyer sur une capacité qu'il ne possède pas. C'était d'ailleurs le scénario de ma démo de juin : un agent local qui consulte un agent d'architecture central.
+
+C'est aussi là que le runtime centralisé que j'imaginais en juin trouve sa place : ces capacités déportées ont besoin de tourner quelque part, et ce n'est pas sur le portable d'un développeur.
+
+Et la question de qui paie quoi reviendra. N'est-ce pas contradictoire avec une plateforme sans marché ? Pas vraiment. La plateforme n'a pas de marché pour ses utilisateurs : les équipes adoptent un geste parce qu'il est plus simple, pas parce qu'elles l'achètent. Mais entre agents, un prix est un signal. Quand un produit délègue une tâche à une capacité déportée, quelqu'un consomme des tokens, du calcul et du temps de l'équipe qui la maintient. Rendre ce coût visible, comme une refacturation interne mais à l'échelle d'une tâche, c'est ce qui permet aux agents de choisir le chemin le plus efficient. C'est là qu'A2A et AP2 trouveront leur place.
 
 Ce sera le moment de travailler ensemble à l'échelle, et de véritables effets de réseau entre producteurs de gestes. Comme le souligne Choudary, l'effet de réseau ne dépend plus de la taille des bases de producteurs et de consommateurs, mais de la qualité des interactions que la plateforme rend possibles[^8].
 
 Les protocoles devront s'adapter eux aussi. AP2 a été conçu pour le e-commerce : en interne, une partie de son flux de paiement, comme la phase de checkout héritée du panier d'achat, n'est pas strictement nécessaire. Dans mon prototype de juin, j'ai pourtant implémenté le protocole complet, pour montrer le flux de bout en bout.
+
 
 > **Le maillage n'était pas une erreur. C'était la couche suivante.**
 

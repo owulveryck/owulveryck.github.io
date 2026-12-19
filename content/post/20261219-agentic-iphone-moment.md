@@ -7,7 +7,7 @@ draft: false
 slug: "mcps-and-skills-wont-scale-the-agentic-sdlc"
 keywords: ["agentic engineering", "ADLC", "harness", "platform", "golden path", "MCP", "skills", "A2A", "AP2"]
 summary: >
-  The iPhone didn't win on APIs. It won when a commodity device, an app store and a shared gesture came together. The agentic SDLC already has its kernel, the harness. What it lacks is the app store, and agentic products worth distributing. The mesh of agents paying each other will come, but last.
+  Most discussions about the agentic SDLC focus on picking the right harness or piling up MCPs and skills. This post argues three things. Giving everyone a harness is only the first stone: stopping there means stopping too early. Scaling then requires two distinct jobs: a trusted distribution (a platform job) and agentic products worth distributing in it (a product job). Finally, agent-to-agent will grow out of these products' need to rely on remote capabilities, not out of a will to build a mesh.
 tags: ["AI", "agents", "architecture", "platform", "agentic-engineering"]
 categories: []
 author: "Olivier Wulveryck"
@@ -19,15 +19,15 @@ reward: false
 mathjax: false
 ---
 
-*In June, I described AI agents that refuse to work until they're paid, and I thought the next step was a centralized runtime where they could meet. I was wrong: not about the destination, but about the order. The iPhone story shows it: before social apps, we needed a commodity device, an app store and a shared gesture. The agentic SDLC has its kernel, the harness. What it lacks is two things: an app store, and agentic products worth distributing in it.*
+*In June, I described AI agents that refuse to work until they're paid, and I thought the next step was a centralized runtime where they could meet. I was wrong: not about the destination, but about the order. The iPhone story shows it: before social apps, we needed a commodity device, an app store and a shared gesture. The agentic SDLC has its kernel, the harness, and it is being put in the hands of every digital practitioner. But that is only the first stone. To scale, it lacks two distinct things: a trusted distribution, the equivalent of the App Store, and agentic products worth distributing in it.*
 
 ## Executive summary
 
-This year, I wrote the pieces of an agentic operating system without seeing it: governance inside the loop, a skills registry, a mesh of agents that pay each other. This post puts them together in four ideas.
+This year, I wrote the pieces of an agentic operating system without seeing it: governance inside the loop, a skills registry, a mesh of agents that pay each other. This post puts them together in four ideas. Most discussions focus on picking the best harness or piling up MCPs and skills; this post argues that what matters is elsewhere.
 
-1. **The harness[^1] is a kernel, and it's good news that it's becoming a commodity.** Like an OS kernel, it runs the agentic loops. It's mandatory, but differentiation moves up to distribution and products.
-2. **What's missing is a trusted distribution.** Public marketplaces solve availability, not trust. At company scale, we need the equivalent of an App Store: a governed distribution that guarantees what it offers is validated for the information system.
-3. **What we must distribute are agentic products, not connectors.** MCPs and skills are the raw material. At scale, the ADLC[^2] needs products: gestures bundled around a business problem, owned by a team, and following a common grammar, just as the HIG did for the iPhone.
+1. **The harness[^1] is a kernel, and it's good news that it's becoming a commodity.** Like an OS kernel, it runs the agentic loops. It's mandatory, and rolling it out to every digital practitioner is under way. But it is only the first stone: believing the transformation is complete once harnesses are deployed is the first-stone trap. Differentiation moves up to distribution and products.
+2. **First job, the platform: what's missing is a trusted distribution.** Public marketplaces solve availability, not trust. At company scale, we need the equivalent of an App Store: a governed distribution that guarantees what it offers is validated for the information system.
+3. **Second job, the product: what we must distribute are agentic products, not connectors.** MCPs and skills are the raw material. At scale, the ADLC[^2] needs products: gestures bundled around a business problem, owned by a team, and following a common grammar, just as the HIG did for the iPhone.
 4. **Agent-to-agent will grow out of the products themselves.** Tomorrow, agentic products will rely on remote capabilities owned by other teams. That is where the mesh of agents delegating work and paying each other will start: the social-app layer, which comes last.
 
 
@@ -122,7 +122,7 @@ And it's precisely when this gesture becomes ordinary that the network can emerg
 
 ## Conclusion: from agentic products to agent-to-agent
 
-If there is one thing to remember from this post, it is that scaling the agentic SDLC happens in stages. The first one is under way: putting harnesses and agentic capabilities in the hands of every digital practitioner. It is essential, but it is only the first stone. Considering the agentic transformation of the SDLC complete once this stage is done means stopping too early: it would be like handing everyone an iPhone, with no App Store and no apps.
+If there is one thing to remember from this post, it is that scaling the agentic SDLC happens in stages. The first one is under way: putting harnesses and agentic capabilities in the hands of every digital practitioner. It is essential, but it is only the first stone. Considering the agentic transformation of the SDLC complete once this stage is done means stopping too early: it would be like handing everyone an iPhone, with no App Store and no apps. That is the first-stone trap.
 
 Two distinct jobs remain: a trusted distribution, and agentic products worth distributing in it. The first is a platform job. The second is a product job, and that is where the real challenges will appear.
 

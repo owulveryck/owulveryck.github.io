@@ -10,6 +10,13 @@ Also available in another language ({{ $t.Language.Locale }}): {{ .Permalink }}
 {{- end }}
 {{- end }}
 
+{{- with site.GetPage "/livre" }}
+
+## Book
+
+- [{{ .Params.book.title }}: {{ .Params.book.subtitle }}]({{ with .OutputFormats.Get "markdown" }}{{ .Permalink }}{{ end }}) (in French). Buy: {{ .Params.book.buy }}
+{{- end }}
+
 ## Posts
 {{ range $p := (where site.RegularPages.ByDate.Reverse "Section" "post") }}
 {{- with $p.OutputFormats.Get "markdown" }}

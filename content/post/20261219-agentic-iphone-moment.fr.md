@@ -2,6 +2,7 @@
 title: "Ni les MCP ni les skills ne feront passer le SDLC agentique à l'échelle. Un moment iPhone, si."
 date: 2026-12-19T10:00:00+01:00
 lastmod: 2026-12-19T10:00:00+01:00
+images: [/assets/agentic-iphone-moment/agentic-app-store.png]
 draft: false
 slug: "mcps-and-skills-wont-scale-the-agentic-sdlc"
 keywords: ["ingénierie agentique", "ADLC", "harnais", "plateforme", "golden path", "MCP", "skills", "A2A", "AP2"]

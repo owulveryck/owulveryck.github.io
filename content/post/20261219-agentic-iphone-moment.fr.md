@@ -121,7 +121,9 @@ Et c'est précisément quand ce geste devient banal que le réseau peut émerger
 
 ## Conclusion : du produit agentique à l'agent-to-agent
 
-Si l'on ne retient qu'une chose de cet article, c'est que le passage à l'échelle du SDLC agentique demande deux choses distinctes : une distribution de confiance, et des produits agentiques qui méritent d'y être distribués. La première est un chantier de plateforme. La seconde est un chantier de produit, et c'est là que les vrais défis vont apparaître.
+Si l'on ne retient qu'une chose de cet article, c'est que le passage à l'échelle du SDLC agentique se construit par étapes. La première est en cours : mettre les harnais et les capacités agentiques entre les mains de tous les acteurs du numérique. Elle est indispensable, mais ce n'est que la première pierre. Considérer la transformation agentique du SDLC comme achevée une fois cette étape franchie, c'est s'arrêter trop tôt : on aurait donné un iPhone à tout le monde, sans App Store ni applications.
+
+Restent deux chantiers distincts : une distribution de confiance, et des produits agentiques qui méritent d'y être distribués. Le premier est un chantier de plateforme. Le second est un chantier de produit, et c'est là que les vrais défis vont apparaître.
 
 Faire le bon produit agentique, d'abord : identifier le geste métier qui vaut la peine d'être outillé, plutôt que d'empiler des skills parce qu'on sait les écrire. C'est du product management, avec sa découverte, ses utilisateurs et ses métriques d'adoption.
 
@@ -135,7 +137,7 @@ Et la question de qui paie quoi reviendra. N'est-ce pas contradictoire avec une 
 
 Ce sera le moment de travailler ensemble à l'échelle, et de véritables effets de réseau entre producteurs de gestes. Comme le souligne Choudary, l'effet de réseau ne dépend plus de la taille des bases de producteurs et de consommateurs, mais de la qualité des interactions que la plateforme rend possibles[^8].
 
-Les protocoles devront s'adapter eux aussi. AP2 a été conçu pour le e-commerce : en interne, une partie de son flux de paiement, comme la phase de checkout héritée du panier d'achat, n'est pas strictement nécessaire. Dans mon prototype de juin, j'ai pourtant implémenté le protocole complet, pour montrer le flux de bout en bout.
+Les protocoles devront s'adapter eux aussi. AP2 a été conçu pour le e-commerce : en interne, une partie de son flux de paiement, comme la phase de checkout héritée du panier d'achat, n'est pas strictement nécessaire.
 
 
 > **Le maillage n'était pas une erreur. C'était la couche suivante.**

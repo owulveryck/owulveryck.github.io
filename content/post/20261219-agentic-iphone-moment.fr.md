@@ -137,7 +137,7 @@ Et la question de qui paie quoi reviendra. N'est-ce pas contradictoire avec une 
 
 Ce sera le moment de travailler ensemble à l'échelle, et de véritables effets de réseau entre producteurs de gestes. Comme le souligne Choudary, l'effet de réseau ne dépend plus de la taille des bases de producteurs et de consommateurs, mais de la qualité des interactions que la plateforme rend possibles[^8].
 
-Les protocoles devront s'adapter eux aussi. AP2 a été conçu pour le e-commerce : en interne, une partie de son flux de paiement, comme la phase de checkout héritée du panier d'achat, n'est pas strictement nécessaire. Dans mon prototype de juin, j'ai pourtant implémenté le protocole complet, pour montrer le flux de bout en bout.
+Les protocoles devront s'adapter eux aussi. AP2 a été conçu pour le e-commerce : en interne, une partie de son flux de paiement, comme la phase de checkout héritée du panier d'achat, n'est pas strictement nécessaire.
 
 
 > **Le maillage n'était pas une erreur. C'était la couche suivante.**

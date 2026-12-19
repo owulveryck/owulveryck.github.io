@@ -137,7 +137,7 @@ And the question of who pays for what will come back. Isn't that contradictory w
 
 That will be the time for working together at scale, and for real network effects between gesture producers. As Choudary points out, the network effect no longer depends on the size of the producer and consumer bases, but on the quality of the interactions the platform makes possible[^8].
 
-Protocols will have to adapt too. AP2 was designed for e-commerce: internally, part of its payment flow, such as the checkout phase inherited from shopping carts, is not strictly necessary. In my June prototype, I implemented the full protocol anyway, to show the complete flow end to end.
+Protocols will have to adapt too. AP2 was designed for e-commerce: internally, part of its payment flow, such as the checkout phase inherited from shopping carts, is not strictly necessary.
 
 
 > **The mesh wasn't a mistake. It was the next layer.**

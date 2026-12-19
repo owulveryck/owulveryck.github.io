@@ -1,0 +1,18 @@
+# {{ site.Title }}
+
+> {{ site.Params.description }}. Posts by {{ site.Params.author.name | default "Olivier Wulveryck" }} on software engineering, agentic engineering, architecture and Wardley mapping.
+
+Each post below links to a Markdown version, meant for agents and LLMs. The HTML version is at the same URL with the .html extension.
+{{- range $t := .Translations }}
+{{- with $t.OutputFormats.Get "llmstxt" }}
+
+Also available in another language ({{ $t.Language.Locale }}): {{ .Permalink }}
+{{- end }}
+{{- end }}
+
+## Posts
+{{ range $p := (where site.RegularPages.ByDate.Reverse "Section" "post") }}
+{{- with $p.OutputFormats.Get "markdown" }}
+- [{{ $p.Title }}]({{ .Permalink }}) ({{ $p.Date.Format "2006-01-02" }})
+{{- end }}
+{{- end }}

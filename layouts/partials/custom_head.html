@@ -4,3 +4,5 @@
 <script src="{{ $printFn.RelPermalink }}" integrity="{{ $printFn.Data.Integrity }}" defer></script>
 {{ $lightbox := resources.Get "js/lightbox.js" | minify | fingerprint }}
 <script src="{{ $lightbox.RelPermalink }}" integrity="{{ $lightbox.Data.Integrity }}" defer></script>
+{{ partial "jsonld.html" . }}
+{{ with .OutputFormats.Get "markdown" }}<link rel="alternate" type="text/markdown" href="{{ .Permalink }}" title="Markdown version">{{ end }}

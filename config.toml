@@ -26,6 +26,34 @@ uglyURLs=true
   pagerSize=7
 
 
+# Machine-readable outputs for agents and LLMs:
+# a Markdown version of each post, and an llms.txt index per language.
+[mediaTypes]
+  [mediaTypes."text/markdown"]
+    suffixes = ["md"]
+
+[outputFormats]
+  [outputFormats.markdown]
+    mediaType = "text/markdown"
+    isPlainText = true
+    isHTML = false
+    noUgly = false
+    rel = "alternate"
+  [outputFormats.llmstxt]
+    mediaType = "text/plain"
+    baseName = "llms"
+    isPlainText = true
+    notAlternative = true
+
+[outputs]
+  home = ["html", "rss", "llmstxt"]
+
+[[cascade]]
+  outputs = ["html", "markdown"]
+  [cascade.target]
+    kind = "page"
+    path = "{/post/**}"
+
 [languages]
 [languages.en]
   label = "English"

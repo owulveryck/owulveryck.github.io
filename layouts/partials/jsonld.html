@@ -1,0 +1,27 @@
+{{- /* JSON-LD structured data for blog posts, read by search engines and agents. */ -}}
+{{- if and .IsPage (eq .Section "post") -}}
+{{- $description := .Params.summary | default .Summary | plainify | htmlUnescape | strings.TrimSpace -}}
+{{- $data := dict
+  "@context" "https://schema.org"
+  "@type" "BlogPosting"
+  "headline" .Title
+  "description" $description
+  "abstract" $description
+  "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00")
+  "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")
+  "inLanguage" .Language.Locale
+  "url" .Permalink
+  "mainEntityOfPage" .Permalink
+  "wordCount" .WordCount
+  "author" (dict "@type" "Person" "name" (.Params.author | default "Olivier Wulveryck") "url" site.Home.Permalink)
+-}}
+{{- with .Params.keywords -}}{{- $data = merge $data (dict "keywords" (delimit . ", ")) -}}{{- end -}}
+{{- with .Params.images -}}{{- $data = merge $data (dict "image" (index . 0 | absURL)) -}}{{- end -}}
+{{- with .OutputFormats.Get "markdown" -}}{{- $data = merge $data (dict "encoding" (dict "@type" "MediaObject" "encodingFormat" "text/markdown" "contentUrl" .Permalink)) -}}{{- end -}}
+{{- with .Translations -}}
+{{- $tr := slice -}}
+{{- range . -}}{{- $tr = $tr | append (dict "@type" "BlogPosting" "inLanguage" .Language.Locale "url" .Permalink) -}}{{- end -}}
+{{- $data = merge $data (dict "workTranslation" $tr) -}}
+{{- end }}
+<script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
+{{- end -}}

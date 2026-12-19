@@ -18,7 +18,7 @@ reward: false
 mathjax: false
 ---
 
-*Il y a environ six mois, j'écrivais sur des agents IA qui refusent de travailler tant qu'ils ne sont pas payés. Je pensais sincèrement que la prochaine étape pour faire tourner le SDLC agentique à l'échelle relevait de l'infrastructure : un runtime agentique centralisé, hors du poste de travail, où les agents pourraient se retrouver, se déléguer du travail et garder l'humain sur la boucle plutôt que dans la boucle. Je me suis trompé : pas sur la destination, mais sur l'ordre. L'iPhone n'a pas gagné grâce à ses API. Il a gagné quand un appareil devenu commodité, un App Store et un geste partagé se sont rencontrés. Le SDLC agentique a déjà son noyau : le harnais. Ce qui lui manque, c'est l'App Store, et des produits agentiques qui valent la peine d'être distribués.*
+*En juin, je décrivais des agents qui refusent de travailler tant qu'ils ne sont pas payés, et je pensais que l'étape suivante était un runtime centralisé où ils pourraient se retrouver. Je me suis trompé, pas sur la destination mais sur l'ordre. L'histoire de l'iPhone le montre : avant les applications sociales, il a fallu un appareil devenu commodité, un App Store et un geste partagé. Le SDLC agentique a son noyau, le harnais. Il lui manque l'App Store.*
 
 ## En résumé
 
@@ -28,27 +28,21 @@ Cette année, j'ai écrit les morceaux d'un système d'exploitation agentique sa
 2. **À l'échelle, l'ADLC[^2] consiste à distribuer des gestes, pas des connecteurs.** L'enjeu est un App Store de produits maîtrisés, sécurisés et cohérents, chacun portant un geste métier, exactement comme l'App Store et les HIG l'ont fait pour l'iPhone. Les MCP et les skills sont la matière première, pas la réponse.
 3. **L'effet de réseau viendra, mais en dernier.** Un maillage d'agents qui se délèguent du travail et se rémunèrent, c'est la couche des applications sociales. Elle n'émerge qu'une fois le noyau et la distribution considérés comme acquis.
 
-## Je me suis trompé
+## Le maillage n'était pas faux, il était prématuré
 
-En juin, j'écrivais sur des agents distribués qui communiqueraient entre eux et refuseraient de travailler tant qu'ils ne seraient pas payés[^3]. L'idée centrale était un maillage d'agents dans lequel chaque agent peut déléguer des tâches à d'autres agents. L'un des bénéfices est de pouvoir optimiser les agents en efficacité et en efficience. Chaque agent serait pensé comme un produit, au sens du product management : conçu, mesuré et amélioré autour de la valeur qu'il délivre, et non des tâches qu'il exécute.
+En juin, je décrivais un maillage d'agents[^3] : chaque agent peut déléguer une tâche à un autre et se faire rémunérer pour le travail rendu. L'intérêt est de penser chaque agent comme un produit, au sens du product management : conçu, mesuré et amélioré autour de la valeur qu'il délivre, et non des tâches qu'il exécute.
 
-Je le présentais comme le futur proche, quelque chose que les plus performants atteindraient en quelques mois. Je me suis trompé. Pas sur la cible, ni vraiment sur le calendrier : le problème, c'est une pièce manquante.
+Je le présentais comme un futur proche, à portée de mois pour les organisations les plus performantes. Ce n'est pas le cas, et ce n'est pas une question de maturité technique : les agents savent déjà se parler. Ce qui manque, c'est ce sur quoi le maillage repose : une manière de distribuer, dans toute l'entreprise, des capacités agentiques auxquelles on peut faire confiance. L'histoire de l'iPhone montre pourquoi cette pièce doit arriver avant.
 
-Pour illustrer la suite de cet article, revenons au début de la révolution numérique, en 2007, à la naissance de l'iPhone.
+## Un usage ne passe à l'échelle que sur des commodités
 
-### Ce que 20 ans d'économie de l'iPhone m'ont appris
+Un nouvel usage peut apparaître tôt, mais il ne passe à l'échelle qu'une fois que ce dont il dépend est devenu une commodité. Une carte de Wardley rendrait cette règle visible ; l'iPhone suffit à l'illustrer.
 
-Soyons honnêtes : en 2007, l'iPhone était une révolution, mais il n'a pas inventé grand-chose techniquement. Sa vraie valeur a été de mettre un ordinateur dans toutes les poches. Un an plus tard, Apple ouvrait ce qui a vraiment changé la donne : l'App Store. Les applications existaient dès lors, mais l'économie des apps n'a décollé que lorsque le smartphone lui-même est devenu une commodité, un appareil que tout le monde possédait et auquel personne ne pensait plus. L'application mobile est alors devenue la brique de base d'une nouvelle économie, et un incontournable à mesure que l'usage nomade devenait la norme.
+En 2007, l'iPhone n'invente pas grand-chose techniquement : sa valeur est de mettre un ordinateur dans toutes les poches. L'App Store ouvre un an plus tard, mais l'économie des apps ne décolle que lorsque le smartphone devient un appareil que tout le monde possède et auquel personne ne pense plus. L'application mobile devient alors la brique de base d'une nouvelle économie.
 
-En parallèle, une seconde chaîne mûrissait : les réseaux mobiles devenaient assez fiables pour être considérés comme acquis.
+Pendant ce temps, une seconde chaîne mûrit : les réseaux mobiles deviennent assez fiables pour être tenus pour acquis. Les applications sociales naissent de la rencontre des deux chaînes, et avec elles l'effet de réseau qui porte toute cette économie. Instagram sort en 2010, trois ans après le premier iPhone : il fallait d'abord tout le reste.
 
-Quand les deux chaînes se sont rencontrées, les applications sociales sont nées : le cœur de l'effet de réseau qui alimente cette économie. Instagram n'est sorti qu'en 2010, trois ans après l'iPhone.
-
-La règle est simple (et une carte de Wardley la rendrait visible, mais c'est une autre histoire) : un nouvel usage peut apparaître tôt, mais il ne passe à l'échelle qu'une fois que ce dont il dépend est devenu une commodité.
-
-Appliquons cela à la disruption actuelle, le SDLC agentique, et le maillage apparaît comme la dernière étape : celle qui libère toute la valeur de la transformation. Mais il dépend de jalons qui doivent être atteints avant, dans l'ordre : le harnais doit devenir un noyau banalisé, une couche de distribution doit émerger, et des produits agentiques spécialisés doivent être conçus et utilisés. Alors seulement, les agents se parleront à l'échelle.
-
-Voici la correspondance que j'utiliserai dans la suite de cet article :
+Le SDLC agentique suit le même ordre. Le maillage est la dernière étape, celle qui libère toute la valeur, mais il suppose que trois jalons soient atteints avant : un harnais banalisé, une couche de distribution, et des produits agentiques réellement utilisés. Le tableau suivant sert de fil conducteur au reste de l'article :
 
 | Ère de l'iPhone | SDLC agentique |
 |---|---|
@@ -58,33 +52,33 @@ Voici la correspondance que j'utiliserai dans la suite de cet article :
 | Des réseaux mobiles fiables | L'interopérabilité : des protocoles d'agent à agent (A2A, AP2) et un runtime partagé où les agents peuvent se retrouver |
 | Les applications sociales | Le maillage : des agents qui se délèguent du travail et se rémunèrent |
 
-L'histoire de l'iPhone nous enseigne donc l'ordre. Mais où en sommes-nous aujourd'hui dans l'exploitation du système agentique, au moins appliqué au SDLC ?
+## Le SDLC agentique a son noyau, pas encore son App Store
 
-## Le système d'exploitation agentique
+Dans ce tableau, la première ligne est presque acquise et la deuxième est vide. C'est là que se joue aujourd'hui le passage à l'échelle.
 
-### Le harnais est un noyau
+### Le harnais est un noyau en voie de banalisation
 
-Dans un système d'exploitation, le noyau est ce qui isole et orchestre l'accès aux ressources physiques. Personne n'utilise un ordinateur pour la valeur de son noyau. C'est simplement un composant obligatoire, qui est là et qui rend service aux programmes qui apportent de la valeur : les applications qui « appliquent un geste ».
+Le harnais est au SDLC agentique ce que le noyau est à un système d'exploitation : indispensable, mais personne ne l'utilise pour lui-même. Un noyau isole et orchestre l'accès aux ressources ; la valeur vient des applications qui tournent au-dessus et qui « appliquent un geste ».
 
-Le harnais joue ce rôle pour les agents : il fait tourner une boucle qui capte une intention, planifie une action, agit, observe ce qui a été fait, et boucle jusqu'à ce que l'intention soit pleinement appliquée.
+Concrètement, le harnais fait tourner une boucle qui capte une intention, planifie une action, agit, observe ce qui a été fait, et boucle jusqu'à ce que l'intention soit pleinement appliquée.
 
 Le harnais est aussi le régulateur : il décide de ce qui est autorisé dans quel contexte. C'est là que se situe la frontière : le harnais est-il simplement le code qui fait tourner la boucle de manière sécurisée, ou aussi les directives, posées par l'utilisateur, qui instruisent et protègent la boucle ? Retenons une définition : le harnais est le produit qui fait tourner la boucle de manière sécurisée. Les directives appartiennent à ce qui tourne au-dessus, et nous verrons que c'est précisément là que la distribution gagne sa confiance.
 
-Et ce harnais existe dans plusieurs produits : Claude Code, OpenCode, Antigravity, Codex… Soyons honnêtes : pour la boucle elle-même, ils sont en grande partie interchangeables. Le harnais devient une commodité.
+Et ce harnais existe dans plusieurs produits : Claude Code, OpenCode, Antigravity, Codex… Pour la boucle elle-même, ils sont en grande partie interchangeables. Le harnais devient une commodité.
 
-Pas complètement, toutefois. Les formats de plugins, les hooks et les modèles de permissions diffèrent encore d'un harnais à l'autre, et c'est plus important qu'il n'y paraît. Une entreprise ne pariera pas ses pratiques sur un seul éditeur : ce qu'elle distribue doit tourner sur le harnais qu'utilisent ses équipes, quel qu'il soit. C'est la convergence des formats ouverts (MCP pour les connecteurs, des formats partagés pour les skills) qui fait du harnais une vraie commodité. D'ici là, la portabilité est la première exigence de toute distribution.
+Pas complètement, toutefois. Les formats de plugins, les hooks et les modèles de permissions diffèrent encore légèrement d'un harnais à l'autre, et c'est plus important qu'il n'y paraît. Une entreprise ne pariera pas ses pratiques sur un seul éditeur : ce qu'elle distribue doit tourner sur le harnais qu'utilisent ses équipes, quel qu'il soit. C'est la convergence des formats ouverts (MCP pour les connecteurs, des formats partagés pour les skills) qui fait du harnais une vraie commodité. D'ici là, la portabilité est la première exigence de toute distribution.
 
 Mais un noyau sans espace applicatif ne sert à rien. Pour être pleinement utile, il ne suffit pas d'avoir des agents capables d'agir en autonomie et de créer des applications pour chaque geste ; il faut un système d'exploitation agentique complet, avec des produits agentiques distribués aux côtés du noyau.
 
-### La distribution, c'est l'App Store
+### Il manque une distribution de confiance
 
-De même que toute la puissance de l'iPhone n'est pas dans le téléphone mais dans les applications qu'on utilise dessus, la vraie puissance du harnais n'est pas ce qu'il sait faire, mais ce qu'il va réellement faire pour vous. Et ce qu'il fait pour vous, dans le contexte du SDLC, c'est interagir avec le système d'information pour construire du logiciel fiable et efficace.
+La vraie puissance du harnais n'est pas ce qu'il sait faire, mais ce qu'il va réellement faire pour vous. C'était déjà vrai de l'iPhone, dont la puissance n'est pas dans le téléphone mais dans les applications qu'on utilise dessus. Dans le contexte du SDLC, ce que le harnais fait pour vous, c'est interagir avec le système d'information pour construire du logiciel fiable et efficace.
 
-Pour distribuer ces applications, il faut une distribution : une sorte d'App Store à l'échelle de l'entreprise, qui distribue ces éléments avec la confiance qu'ils sont adaptés et validés pour votre besoin.
+Pour cela, il faut une distribution : une sorte d'App Store à l'échelle de l'entreprise, qui distribue ces capacités avec la confiance qu'elles sont adaptées et validées pour votre besoin.
 
 On pourrait objecter que ce magasin existe déjà : les marketplaces publiques de plugins, de serveurs MCP et de skills grossissent chaque semaine. Mais elles résolvent la disponibilité, pas la confiance. En entreprise, la question n'est pas « existe-t-il un outil pour ça ? » mais « cet outil est-il validé pour notre système d'information, nos règles de sécurité et notre manière de travailler ? ». Une marketplace publique ne peut pas y répondre. Une distribution gouvernée, si : c'est ce que j'appelais le registre de skills gouverné[^4], vu ici du côté du consommateur.
 
-Et une distribution qui ne contiendrait que des connecteurs serait un magasin, pas un App Store. Elle ne ferait jamais du système agentique une plateforme, et ne transformerait donc pas l'entreprise.
+Encore faut-il savoir ce qu'on y distribue. Une distribution qui ne contiendrait que des connecteurs serait un magasin, pas un App Store. Elle ne ferait jamais du système agentique une plateforme, et ne transformerait donc pas l'entreprise.
 
 ## Distribuer des produits, pas des connecteurs
 
@@ -113,7 +107,7 @@ C'est à ce moment-là que le système d'exploitation de l'ADLC sera complet.
 
 Donc : un système d'exploitation, plusieurs producteurs, plusieurs consommateurs, un geste commun. Nous dessinons les contours d'une plateforme. Mais ici, l'objectif n'est pas de vendre plus. Alors comment crée-t-elle davantage de valeur pour l'entreprise ?
 
-## Une plateforme sans marché
+## Une plateforme qui diffuse une pratique, pas un marché
 
 Pour Sangeet Paul Choudary[^5], une plateforme ne produit rien : elle met en relation des producteurs et des consommateurs, de manière répétée et efficace. Au sein d'une entreprise, le cadre s'applique : des producteurs travaillent chacun sur un geste, et les équipes digitales le consomment.
 
@@ -123,7 +117,7 @@ Ici, les garde-fous jouent le rôle des barrières sur un circuit de Formule 1 :
 
 Et c'est précisément quand ce geste devient banal que le réseau peut émerger.
 
-## L'effet de réseau
+## Le maillage arrive en dernier, et c'est normal
 
 Une fois le noyau et la distribution devenus des commodités, la seconde chaîne peut rejoindre la première. Les agents délégueront du travail d'un produit à un autre, entre équipes. C'est aussi là que le runtime centralisé que j'imaginais en juin trouve sa place : les agents ont besoin d'un endroit où se retrouver qui ne soit pas le portable d'un développeur.
 

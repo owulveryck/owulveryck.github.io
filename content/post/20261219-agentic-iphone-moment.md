@@ -18,7 +18,7 @@ reward: false
 mathjax: false
 ---
 
-*About six months ago, I wrote about AI agents that refuse to work until they're paid. I genuinely thought the next move to run the agentic SDLC at scale was infrastructure: a centralized agentic runtime, off the workstation, where agents could meet, delegate work to each other and keep the human on the loop instead of in it. I was wrong: not about the destination, but about the order. The iPhone didn't win on APIs. It won when a commodity device, an app store and a shared gesture came together. The agentic SDLC already has its kernel, the harness. What it lacks is the app store, and agentic products worth distributing.*
+*In June, I described AI agents that refuse to work until they're paid, and I thought the next step was a centralized runtime where they could meet. I was wrong: not about the destination, but about the order. The iPhone story shows it: before social apps, we needed a commodity device, an app store and a shared gesture. The agentic SDLC has its kernel, the harness. What it lacks is the app store.*
 
 ## Executive summary
 
@@ -28,27 +28,21 @@ This year, I wrote the pieces of an agentic operating system without seeing it: 
 2. **At scale, the ADLC[^2] is about distributing gestures, not connectors.** What's at stake is an app store of controlled, secure and consistent products, each carrying a business gesture, just as the App Store and the HIG did for the iPhone. MCPs and skills are the raw material, not the answer.
 3. **The network effect will come, but last.** A mesh of agents delegating work and paying each other is the social-app layer. It only emerges once the kernel and the distribution are taken for granted.
 
-## I was wrong
+## The mesh wasn't wrong, it was premature
 
-In June, I wrote about distributed agents that would communicate with each other and refuse to work until they got paid[^3]. The central idea was a mesh of agents where each agent can delegate tasks to other agents. One of the benefits is the ability to optimize agents for effectiveness and efficiency. Each agent would be thought of as a product, in the product management sense: designed, measured and improved around the value it delivers, not around the tasks it runs.
+In June, I described a mesh of agents[^3]: each agent can delegate a task to another one and get paid for the work delivered. The point is to think of each agent as a product, in the product management sense: designed, measured and improved around the value it delivers, not around the tasks it runs.
 
-I presented it as the near future, something top performers would reach within months. I was wrong. Not about the target, and not really about the timeline either: the problem is a missing piece.
+I presented it as the near future, within months for the best-performing organizations. It isn't, and not because of technical maturity: agents can already talk to each other. What is missing is what the mesh stands on: a way to distribute, across the whole company, agentic capabilities people can trust. The iPhone story shows why this piece has to come first.
 
-To illustrate the rest of this article, let's go back to the beginning of the digital revolution in 2007, when the iPhone was born.
+## A new use only scales on commodities
 
-### What 20 years of the iPhone economy taught me
+A new use can appear early, but it only scales once what it depends on has become a commodity. A Wardley map would make this rule visible; the iPhone is enough to illustrate it.
 
-Let's be honest: in 2007, the iPhone was a revolution, but it invented little technically. Its real value was putting a computer in everyone's pocket. A year later, Apple opened the real game changer: the App Store. Apps existed from then on, but the app economy only took off when the smartphone itself became a commodity, a device everyone owned and nobody had to think about. The mobile application then became the basic building block of a new economy, and a must-have as nomadic use became the norm.
+In 2007, the iPhone invented little technically: its value was putting a computer in everyone's pocket. The App Store opened a year later, but the app economy only took off when the smartphone became a device everyone owned and nobody thought about anymore. The mobile application then became the basic building block of a new economy.
 
-In parallel, a second chain was maturing: mobile networks became reliable enough to be taken for granted.
+Meanwhile, a second chain was maturing: mobile networks became reliable enough to be taken for granted. Social applications were born where the two chains met, and with them the network effect that powers this whole economy. Instagram came out in 2010, three years after the first iPhone: everything else had to come first.
 
-When the two chains met, social applications were born: the heart of the network effect that powers this economy. Instagram only came out in 2010, three years after the iPhone.
-
-The rule is simple (and Wardley mapping would make it visible, but it is another story): a new use can appear early, but it can only scale once what it depends on has become a commodity.
-
-Apply this to today's disruption, the agentic SDLC, and the mesh appears as the last step: the one that unlocks the full value of the transformation. But it depends on milestones that must be reached first, in order: the harness must become a commodity kernel, a distribution layer must emerge, and specialized agentic products must be designed and used. Only then will agents talk to each other at scale.
-
-Here is the mapping I will use for the rest of this post:
+The agentic SDLC follows the same order. The mesh is the last step, the one that unlocks the full value, but it requires three milestones first: a commodity harness, a distribution layer, and agentic products that are actually used. The following table is the thread for the rest of this post:
 
 | iPhone era | Agentic SDLC |
 |---|---|
@@ -58,33 +52,33 @@ Here is the mapping I will use for the rest of this post:
 | Reliable mobile networks | Interoperability: agent-to-agent protocols (A2A, AP2) and a shared runtime where agents can meet |
 | Social applications | The mesh: agents delegating work and paying each other |
 
-So the iPhone story teaches us the order. But where do we stand right now in terms of operating the agentic system, at least as applied to the SDLC?
+## The agentic SDLC has its kernel, not yet its App Store
 
-## The Agentic Operating System
+In this table, the first row is almost done and the second one is empty. That is where scaling is at stake today.
 
-### The harness is a kernel
+### The harness is a kernel becoming a commodity
 
-Inside an operating system, the kernel is what isolates and orchestrates access to the physical resources. Nobody uses a computer for the value of its kernel. It is simply a mandatory component that sits there and provides value to the programs that bring value: the applications that "apply a gesture".
+The harness is to the agentic SDLC what the kernel is to an operating system: mandatory, but nobody uses it for its own sake. A kernel isolates and orchestrates access to resources; the value comes from the applications running on top of it, the ones that "apply a gesture".
 
-The harness plays this role for agents: it runs a loop to capture an intent, plan an action, act, observe what has been done and loop until the intent is fully applied.
+In practice, the harness runs a loop to capture an intent, plan an action, act, observe what has been done and loop until the intent is fully applied.
 
 The harness is also the governor: it decides what's allowed in which context. This is where the frontier lies: is the harness simply the code that runs the loop in a secure way, or also the directives, set by the user, that instruct and protect the loop? Let's settle on a definition: the harness is the product that runs the loop in a secure way. The directives belong to what runs on top of it, and we will see that this is exactly where the distribution earns its trust.
 
-And this harness exists in several products: Claude Code, OpenCode, Antigravity, Codex… Let's be honest: for the core loop, they can mostly be swapped for one another. The harness is becoming a commodity.
+And this harness exists in several products: Claude Code, OpenCode, Antigravity, Codex… For the core loop, they can mostly be swapped for one another. The harness is becoming a commodity.
 
 Not entirely, though. Plugin formats, hooks and permission models still differ from one harness to another, and this matters more than it seems. A company will not bet its practices on a single vendor: what it distributes must run on whichever harness its teams use. The convergence of open formats (MCP for connectors, shared formats for skills) is what turns the harness into a real commodity. Until then, portability is the first requirement of any distribution.
 
 But a kernel without an application space is useless. To be fully useful, we don't just need agents that can act autonomously and create applications for every gesture; we need a complete agentic operating system, with agentic products distributed alongside the kernel.
 
-### Distribution is the App Store
+### What's missing is a trusted distribution
 
-Just as the full power of the iPhone is not in the telephone but in the applications you use on it, the true power of the harness is not what it can do, but what it will actually do for you. And what it does for you in the context of the SDLC is interact with the information system to build reliable and efficient software.
+The true power of the harness is not what it can do, but what it will actually do for you. This was already true of the iPhone, whose power is not in the telephone but in the applications you use on it. In the context of the SDLC, what the harness does for you is interact with the information system to build reliable and efficient software.
 
-To distribute those applications, we need a distribution: a sort of company-scale app store that distributes those elements with trust and confidence that they are suitable and validated for your need.
+For that, we need a distribution: a sort of company-scale app store that distributes these capabilities with trust and confidence that they are suitable and validated for your need.
 
 One could object that this store already exists: public marketplaces of plugins, MCP servers and skills are growing every week. But they solve availability, not trust. Inside a corporation, the question is not "is there a tool for that?" but "is this tool validated for our information system, our security rules and our way of working?". A public marketplace cannot answer that. A governed distribution can: this is what I called the governed skills registry[^4], seen here from the consumer's side.
 
-And a distribution filled only with connectors would be a store, not an app store. It would never turn the agentic system into a platform, and therefore would not transform the corporation.
+Still, we need to know what to distribute. A distribution filled only with connectors would be a store, not an app store. It would never turn the agentic system into a platform, and therefore would not transform the corporation.
 
 ## Distributing products, not connectors
 
@@ -113,7 +107,7 @@ This is when the ADLC operating system will be complete.
 
 So: an operating system, several producers, several consumers, a common gesture. We are drawing the outline of a platform. But here, the goal is not to sell more. So how does it create more value for the company?
 
-## A marketless platform
+## A platform that spreads a practice, not a market
 
 For Sangeet Paul Choudary[^5], a platform doesn't produce anything: it connects producers and consumers, repeatedly and efficiently. Inside a company, the frame fits: producers each work on a gesture, and the digital teams consume it.
 
@@ -123,7 +117,7 @@ Here, guardrails play the role of the barriers on a Formula 1 track: well placed
 
 And it's precisely when this gesture becomes ordinary that the network can emerge.
 
-## The network effect
+## The mesh comes last, and that's fine
 
 Once the kernel and the distribution are commodities, the second chain can join the first. Agents will delegate work from one product to another, across teams. This is also where the centralized runtime I imagined in June finds its place: agents need somewhere to meet that is not a developer's laptop.
 

@@ -41,5 +41,10 @@
   "license" "https://creativecommons.org/licenses/by-sa/4.0/"
   "offers" (dict "@type" "Offer" "url" $b.buy "availability" "https://schema.org/InStock")
 -}}
+{{- with $b.isbn -}}{{- $data = merge $data (dict "isbn" .) -}}{{- end -}}
+{{- with $b.pages -}}{{- $data = merge $data (dict "numberOfPages" .) -}}{{- end -}}
+{{- with $b.published -}}{{- $data = merge $data (dict "datePublished" .) -}}{{- end -}}
+{{- with $b.format -}}{{- $data = merge $data (dict "bookFormat" (printf "https://schema.org/%s" .)) -}}{{- end -}}
+{{- with $b.publisher -}}{{- $data = merge $data (dict "publisher" (dict "@type" "Organization" "name" .)) -}}{{- end -}}
 <script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
 {{- end -}}

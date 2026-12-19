@@ -17,6 +17,11 @@ book:
   language: "fr"
   buy: "https://www.amazon.fr/dp/B0HJ9XLBN6"
   image: "/assets/livre/le-futur-se-trace.jpg"
+  isbn: "979-8192942420"
+  pages: 290
+  published: "2026-09-07"
+  format: "Paperback"
+  publisher: "Independently published"
 comment: false
 toc: false
 reward: false
@@ -36,6 +41,8 @@ To break this dilemma, and to get moving (sometimes collectively), you need to u
 Building on the work of Simon Wardley, the Cynefin framework and Nassim Nicholas Taleb's Black Swans, *Le futur se trace* does not hand you ready-made answers. It gives you models to structure the landscape and decide, more lucidly, where to put the effort.
 
 <p style="clear: both;"><a href="https://www.amazon.fr/dp/B0HJ9XLBN6" style="display: inline-block; padding: .6em 1.4em; background: #c05b4d; color: #fff; border-radius: 6px; text-decoration: none; font-weight: bold;">Buy the book on Amazon</a></p>
+
+<small>Paperback, 290 pages, in French, published on September 7, 2026 (independently published). ISBN-13: 979-8192942420.</small>
 
 ## What you will learn
 

@@ -17,6 +17,11 @@ book:
   language: "fr"
   buy: "https://www.amazon.fr/dp/B0HJ9XLBN6"
   image: "/assets/livre/le-futur-se-trace.jpg"
+  isbn: "979-8192942420"
+  pages: 290
+  published: "2026-09-07"
+  format: "Paperback"
+  publisher: "Independently published"
 comment: false
 toc: false
 reward: false
@@ -36,6 +41,8 @@ Pour casser ce dilemme, et se mettre en mouvement (parfois collectivement), il f
 S'appuyant sur les travaux de Simon Wardley, le cadre Cynefin et les Cygnes Noirs de Nassim Nicholas Taleb, *Le futur se trace* n'apporte pas de réponse toute faite. Il donne des modèles pour structurer le paysage et décider, plus lucidement, où porter l'effort.
 
 <p style="clear: both;"><a href="https://www.amazon.fr/dp/B0HJ9XLBN6" style="display: inline-block; padding: .6em 1.4em; background: #c05b4d; color: #fff; border-radius: 6px; text-decoration: none; font-weight: bold;">Acheter le livre sur Amazon</a></p>
+
+<small>Broché, 290 pages, paru le 7 septembre 2026 (publication indépendante). ISBN-13 : 979-8192942420.</small>
 
 ## Ce que vous apprendrez
 

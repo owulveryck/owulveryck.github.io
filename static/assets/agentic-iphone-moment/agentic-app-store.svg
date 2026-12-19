@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">The agentic app store</title>
+  <desc id="d">A generic agent workspace: a chat panel on the left and, where the canvas would be, a home screen of agentic applications. The featured app is an A whose crossbar is the agentic loop, with a notification badge.</desc>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#D5D8DC"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="#E9EBEE"/>
+
+  <!-- Window -->
+  <rect x="64" y="44" width="1072" height="546" rx="18" fill="#1F2328" opacity="0.10" transform="translate(0 6)"/>
+  <rect x="64" y="44" width="1072" height="546" rx="18" fill="#FFFFFF"/>
+  <!-- title bar -->
+  <path d="M82 44 H1118 A18 18 0 0 1 1136 62 V84 H64 V62 A18 18 0 0 1 82 44 Z" fill="#F3F4F6"/>
+  <circle cx="92" cy="64" r="6" fill="#CDD1D6"/>
+  <circle cx="112" cy="64" r="6" fill="#CDD1D6"/>
+  <circle cx="132" cy="64" r="6" fill="#CDD1D6"/>
+  <rect x="520" y="56" width="160" height="16" rx="8" fill="#E2E5E9"/>
+
+  <!-- activity bar -->
+  <rect x="64" y="84" width="52" height="506" fill="#F3F4F6"/>
+  <path d="M64 572 V572 A18 18 0 0 0 82 590 H116 V572 Z" fill="#F3F4F6"/>
+  <g fill="none" stroke="#9AA0A6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="80" y="108" width="20" height="20" rx="5"/>
+    <circle cx="88" cy="162" r="8"/><path d="M94 168 L100 174"/>
+    <path d="M82 202 H98 M82 210 H98 M82 218 H92"/>
+  </g>
+  <rect x="64" y="104" width="3" height="28" fill="#0F6E56"/>
+
+  <!-- chat panel -->
+  <rect x="116" y="84" width="300" height="506" fill="#FAFAFB"/>
+  <line x1="416" y1="84" x2="416" y2="590" stroke="#E5E7EB" stroke-width="2"/>
+  <!-- user bubble -->
+  <rect x="236" y="116" width="160" height="40" rx="14" fill="#E2E5E9"/>
+  <rect x="252" y="130" width="110" height="10" rx="5" fill="#B9BEC4"/>
+  <!-- agent answer -->
+  <circle cx="148" cy="190" r="13" fill="#0F6E56"/>
+  <path d="M154 186 A6 6 0 1 1 150 182" fill="none" stroke="#FAC775" stroke-width="3" stroke-linecap="round"/>
+  <rect x="172" y="182" width="200" height="10" rx="5" fill="#D5D8DC"/>
+  <rect x="172" y="202" width="170" height="10" rx="5" fill="#D5D8DC"/>
+  <rect x="172" y="222" width="186" height="10" rx="5" fill="#D5D8DC"/>
+  <!-- plan steps -->
+  <g>
+    <rect x="172" y="252" width="208" height="88" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+    <circle cx="192" cy="274" r="7" fill="#0F6E56"/>
+    <path d="M188 274 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="208" y="269" width="120" height="10" rx="5" fill="#D5D8DC"/>
+    <circle cx="192" cy="298" r="7" fill="#0F6E56"/>
+    <path d="M188 298 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="208" y="293" width="140" height="10" rx="5" fill="#D5D8DC"/>
+    <circle cx="192" cy="322" r="7" fill="none" stroke="#0F6E56" stroke-width="2.5"/>
+    <rect x="208" y="317" width="100" height="10" rx="5" fill="#E5E7EB"/>
+  </g>
+  <!-- prompt box -->
+  <rect x="136" y="514" width="260" height="56" rx="16" fill="#FFFFFF" stroke="#D5D8DC" stroke-width="2"/>
+  <rect x="156" y="537" width="120" height="10" rx="5" fill="#E2E5E9"/>
+  <circle cx="368" cy="542" r="15" fill="#0F6E56"/>
+  <path d="M368 550 V535 M361 541 L368 534 L375 541" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- canvas -->
+  <path d="M418 84 H1136 V572 A18 18 0 0 1 1118 590 H418 Z" fill="url(#dots)"/>
+
+  <!-- app grid: 4 x 2, tiles 110, gap 44 -->
+  <!-- row 1 -->
+  <g transform="translate(496 172)">
+    <rect width="110" height="110" rx="28" fill="#534AB7"/>
+    <path d="M55 26 L80 36 V58 C80 74 68 84 55 88 C42 84 30 74 30 58 V36 Z" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(650 172)">
+    <rect width="110" height="110" rx="28" fill="#0F6E56"/>
+    <g stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" fill="none">
+      <path d="M55 24 L33 84"/><path d="M55 24 L77 84"/>
+    </g>
+    <path d="M66 54 A13 13 0 1 1 44 54" fill="none" stroke="#FAC775" stroke-width="6" stroke-linecap="round"/>
+    <polygon points="49,48 40,58 37,47" fill="#FAC775" stroke="#FAC775" stroke-width="2" stroke-linejoin="round"/>
+    <!-- badge -->
+    <circle cx="104" cy="6" r="18" fill="#E24B4A" stroke="#FFFFFF" stroke-width="4"/>
+    <path d="M97 6 C97 0 103 0 104 6 C105 12 111 12 111 6 C111 0 105 0 104 6 C103 12 97 12 97 6 Z" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+  </g>
+  <g transform="translate(804 172)">
+    <rect width="110" height="110" rx="28" fill="#D85A30"/>
+    <g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round">
+      <circle cx="36" cy="32" r="8"/><circle cx="36" cy="80" r="8"/><circle cx="76" cy="44" r="8"/>
+      <path d="M36 40 V72 M76 52 C76 66 50 62 40 74"/>
+    </g>
+  </g>
+  <g transform="translate(958 172)">
+    <rect width="110" height="110" rx="28" fill="#185FA5"/>
+    <g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="50" cy="50" r="20"/><path d="M65 65 L82 82"/><path d="M42 50 l6 6 l10 -12"/>
+    </g>
+  </g>
+  <!-- row 2 -->
+  <g transform="translate(496 326)">
+    <rect width="110" height="110" rx="28" fill="#993556"/>
+    <g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M44 26 V50 L28 80 H82 L66 50 V26"/><path d="M40 26 H70"/>
+    </g>
+  </g>
+  <g transform="translate(650 326)">
+    <rect width="110" height="110" rx="28" fill="#3B6D11"/>
+    <g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="28" y="30" width="22" height="22" rx="5"/><rect x="60" y="30" width="22" height="22" rx="5"/>
+      <rect x="28" y="62" width="22" height="22" rx="5"/><path d="M71 62 V84 M60 73 H82"/>
+    </g>
+  </g>
+  <g transform="translate(804 326)">
+    <rect width="110" height="110" rx="28" fill="#854F0B"/>
+    <g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M26 80 A30 30 0 0 1 84 80"/><path d="M55 80 L70 56"/>
+    </g>
+  </g>
+  <!-- empty slot: still to build -->
+  <g transform="translate(958 326)">
+    <rect x="2" y="2" width="106" height="106" rx="27" fill="#FFFFFF" fill-opacity="0.6" stroke="#B4B8BD" stroke-width="3" stroke-dasharray="8 7"/>
+    <path d="M55 40 V70 M40 55 H70" stroke="#B4B8BD" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- dock / home indicator -->
+  <rect x="707" y="490" width="140" height="8" rx="4" fill="#C9CCD0"/>
+</svg>

@@ -7,7 +7,7 @@ draft: false
 slug: "mcps-and-skills-wont-scale-the-agentic-sdlc"
 keywords: ["ingénierie agentique", "ADLC", "harnais", "plateforme", "golden path", "MCP", "skills", "A2A", "AP2"]
 summary: >
-  L'iPhone n'a pas gagné grâce à ses API. Il a gagné quand un appareil devenu commodité, un App Store et un geste partagé se sont rencontrés. Le SDLC agentique a déjà son noyau : le harnais. Ce qui lui manque, c'est l'App Store, et des produits agentiques qui valent la peine d'être distribués. Le maillage d'agents qui se rémunèrent entre eux viendra, mais en dernier.
+  La plupart des discussions sur le SDLC agentique portent sur le choix du harnais ou sur l'accumulation de MCP et de skills. Cet article défend trois idées. Équiper tout le monde d'un harnais n'est que la première pierre : s'arrêter là, c'est s'arrêter trop tôt. Le passage à l'échelle demande ensuite deux chantiers distincts : une distribution de confiance (un chantier de plateforme) et des produits agentiques qui méritent d'y être distribués (un chantier de produit). Enfin, l'agent-to-agent naîtra du besoin de ces produits de s'appuyer sur des capacités déportées, pas d'une volonté de construire un maillage.
 tags: ["AI", "agents", "architecture", "plateforme", "ingénierie-agentique"]
 categories: []
 author: "Olivier Wulveryck"
@@ -19,15 +19,15 @@ reward: false
 mathjax: false
 ---
 
-*En juin, je décrivais des agents qui refusent de travailler tant qu'ils ne sont pas payés, et je pensais que l'étape suivante était un runtime centralisé où ils pourraient se retrouver. Je me suis trompé, pas sur la destination mais sur l'ordre. L'histoire de l'iPhone le montre : avant les applications sociales, il a fallu un appareil devenu commodité, un App Store et un geste partagé. Le SDLC agentique a son noyau, le harnais. Il lui manque deux choses : un App Store, et des produits agentiques qui méritent d'y être distribués.*
+*En juin, je décrivais des agents qui refusent de travailler tant qu'ils ne sont pas payés, et je pensais que l'étape suivante était un runtime centralisé où ils pourraient se retrouver. Je me suis trompé, pas sur la destination mais sur l'ordre. L'histoire de l'iPhone le montre : avant les applications sociales, il a fallu un appareil devenu commodité, un App Store et un geste partagé. Le SDLC agentique a son noyau, le harnais, et il est en train d'être mis entre les mains de tous les acteurs du numérique. Mais ce n'est que la première pierre. Pour passer à l'échelle, il lui manque deux choses distinctes : une distribution de confiance, l'équivalent de l'App Store, et des produits agentiques qui méritent d'y être distribués.*
 
 ## En résumé
 
-Cette année, j'ai écrit les morceaux d'un système d'exploitation agentique sans le voir : la gouvernance dans la boucle, un registre de skills, un maillage d'agents qui se rémunèrent entre eux. Cet article les assemble en quatre idées.
+Cette année, j'ai écrit les morceaux d'un système d'exploitation agentique sans le voir : la gouvernance dans la boucle, un registre de skills, un maillage d'agents qui se rémunèrent entre eux. Cet article les assemble en quatre idées. La plupart des discussions portent sur le choix du meilleur harnais ou sur l'accumulation de MCP et de skills ; cet article défend que l'essentiel se joue ailleurs.
 
-1. **Le harnais[^1] est un noyau, et c'est une bonne nouvelle qu'il devienne une commodité.** Comme le noyau d'un OS, il fait tourner les boucles agentiques. Il est indispensable, mais la différenciation se déplace vers la distribution et les produits.
-2. **Il manque une distribution de confiance.** Les marketplaces publiques résolvent la disponibilité, pas la confiance. À l'échelle d'une entreprise, il faut l'équivalent d'un App Store : une distribution gouvernée, qui garantit que ce qu'elle propose est validé pour le système d'information.
-3. **Ce qu'il faut distribuer, ce sont des produits agentiques, pas des connecteurs.** Les MCP et les skills sont la matière première. À l'échelle, l'ADLC[^2] demande des produits : des gestes assemblés autour d'un problème métier, portés par une équipe, et qui respectent une grammaire commune, comme les HIG pour l'iPhone.
+1. **Le harnais[^1] est un noyau, et c'est une bonne nouvelle qu'il devienne une commodité.** Comme le noyau d'un OS, il fait tourner les boucles agentiques. Il est indispensable, et son déploiement à tous les acteurs du numérique est en cours. Mais ce n'est que la première pierre : croire la transformation achevée une fois les harnais déployés, c'est le piège de la première pierre. La différenciation se déplace vers la distribution et les produits.
+2. **Premier chantier, la plateforme : il manque une distribution de confiance.** Les marketplaces publiques résolvent la disponibilité, pas la confiance. À l'échelle d'une entreprise, il faut l'équivalent d'un App Store : une distribution gouvernée, qui garantit que ce qu'elle propose est validé pour le système d'information.
+3. **Second chantier, le produit : ce qu'il faut distribuer, ce sont des produits agentiques, pas des connecteurs.** Les MCP et les skills sont la matière première. À l'échelle, l'ADLC[^2] demande des produits : des gestes assemblés autour d'un problème métier, portés par une équipe, et qui respectent une grammaire commune, comme les HIG pour l'iPhone.
 4. **L'agent-to-agent naîtra des produits eux-mêmes.** Demain, les produits agentiques s'appuieront sur des capacités déportées, portées par d'autres équipes. C'est de là que partira le maillage d'agents qui se délèguent du travail et se rémunèrent : la couche des applications sociales, qui arrive en dernier.
 
 
@@ -122,7 +122,7 @@ Et c'est précisément quand ce geste devient banal que le réseau peut émerger
 
 ## Conclusion : du produit agentique à l'agent-to-agent
 
-Si l'on ne retient qu'une chose de cet article, c'est que le passage à l'échelle du SDLC agentique se construit par étapes. La première est en cours : mettre les harnais et les capacités agentiques entre les mains de tous les acteurs du numérique. Elle est indispensable, mais ce n'est que la première pierre. Considérer la transformation agentique du SDLC comme achevée une fois cette étape franchie, c'est s'arrêter trop tôt : on aurait donné un iPhone à tout le monde, sans App Store ni applications.
+Si l'on ne retient qu'une chose de cet article, c'est que le passage à l'échelle du SDLC agentique se construit par étapes. La première est en cours : mettre les harnais et les capacités agentiques entre les mains de tous les acteurs du numérique. Elle est indispensable, mais ce n'est que la première pierre. Considérer la transformation agentique du SDLC comme achevée une fois cette étape franchie, c'est s'arrêter trop tôt : on aurait donné un iPhone à tout le monde, sans App Store ni applications. C'est le piège de la première pierre.
 
 Restent deux chantiers distincts : une distribution de confiance, et des produits agentiques qui méritent d'y être distribués. Le premier est un chantier de plateforme. Le second est un chantier de produit, et c'est là que les vrais défis vont apparaître.
 
